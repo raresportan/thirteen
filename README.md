@@ -1,5 +1,7 @@
 # The Thirteenth Passenger
 
+![The Thirteenth Passenger gameplay screenshot](preview.png)
+
 Launch The Thirteenth Passenger.app on macOS. Everything runs offline. Click two passenger portraits to exchange their positions. Check the order to hear a witness. Journal revisits past statements without losing progress. Hint fixes one correct position.
 
 Number keys select portraits, Z undoes, H gives a hint, M toggles audio, and Control-Command-F toggles full screen. Progress is stored locally in macOS preferences. You can revisit the final decision after finishing.
