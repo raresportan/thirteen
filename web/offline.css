@@ -1,0 +1,16 @@
+.offline-ready {
+  position: fixed;
+  z-index: 30;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100vw - 32px);
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #182327;
+  color: #fff7df;
+  font: 600 14px/1.35 system-ui, sans-serif;
+  text-align: center;
+  pointer-events: none;
+  box-shadow: 0 2px 12px #0005;
+}

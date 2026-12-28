@@ -9,3 +9,4 @@ sed -e '/^<!-- browser-loading-screen -->$/r web/loading.html' \
 cp web/loading.js "$output/"
 cp src/*.js src/*.png "$output/"
 cp -R src/fonts "$output/"
+python3 web/build-offline.py "$output"
