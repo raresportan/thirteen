@@ -2,9 +2,9 @@ const $=q=>document.querySelector(q),dialog=$('dialog')
 function resize(){$('#stage').style.transform='translate(-50%,-50%) scale('+Math.min(innerWidth/1440,innerHeight/900)+')'}
 onresize=resize;resize()
 const fresh=()=>({k:0,mode:'title',mute:false,row:[...puzzles[0][0]],locked:[],undo:[],end:null})
-let s=window.saved||fresh(),selected=-1,book=0,ac,beat=0
+let s=gameStorage.load()||fresh(),selected=-1,book=0,ac,beat=0
 let resume=s.mode!=='title',replaying=false
-function save(){window.webkit?.messageHandlers.save.postMessage(JSON.stringify(s))}
+function save(){gameStorage.save(s)}
 function tone(f,d=.25,v=.045,delay=0){
  if(!ac||s.mute)return
  let o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+delay

@@ -1,5 +1,7 @@
 # The Thirteenth Passenger
 
+[Play in browser](https://raresportan.github.io/thirteen/)
+
 ![The Thirteenth Passenger gameplay screenshot](preview.png)
 
 Launch The Thirteenth Passenger.app on macOS. Everything runs offline. Click two passenger portraits to exchange their positions. Check the order to hear a witness. Journal revisits past statements without losing progress. Hint fixes one correct position.
