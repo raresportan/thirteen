@@ -1,5 +1,7 @@
 # The Thirteenth Passenger
 
+A deduction puzzle game aboard a night train: put the passengers in the right order from the clues to hear each witness and unravel the story.
+
 [Play in browser](https://raresportan.github.io/thirteen/)
 
 ![The Thirteenth Passenger gameplay screenshot](preview.png)
