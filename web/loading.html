@@ -1,0 +1,76 @@
+<style>
+#game-loading {
+  --load-background: radial-gradient(ellipse at 50% 42%, #19383b, #041215 74%);
+  --load-text: #fff0cc;
+}
+#game-loading .load-art {
+  position: relative;
+  width: 118px;
+  height: 50px;
+  color: #e7bd77;
+}
+#game-loading .load-art::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 9px;
+  border-block: 1px solid #aa8961;
+  background: repeating-linear-gradient(90deg, transparent 0 12px, #aa8961 12px 14px);
+  animation: passenger-track .5s linear infinite;
+}
+#game-loading .load-art i {
+  position: absolute;
+  inset: 5px 16px 14px;
+  border: 2px solid currentColor;
+  border-radius: 8px 8px 4px 4px;
+  background: radial-gradient(circle at center, #f8d699 0 4px, transparent 5px) 2px center / 19px 16px repeat-x,
+              #0a2427;
+  box-shadow: 0 4px 12px #0007;
+  animation: passenger-carriage .95s ease-in-out infinite alternate;
+}
+@keyframes passenger-track {
+  to { background-position: -14px center; }
+}
+@keyframes passenger-carriage {
+  to { transform: translateX(3px) rotate(.6deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #game-loading .load-art::before { animation: none; }
+}
+#game-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  padding: 24px;
+  background: var(--load-background);
+  color: var(--load-text);
+  text-align: center;
+  font: 1.15rem/1.35 Georgia, serif;
+  letter-spacing: .035em;
+}
+#game-loading p { margin: 0; }
+#game-loading button {
+  padding: .5em 1.1em;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+#game-loading.load-failed .load-art { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  #game-loading .load-art,
+  #game-loading .load-art i { animation: none; }
+}
+</style>
+<div id="game-loading" data-surface="#stage" data-images="arrival.png car.png cast.png night.png" data-fonts="display label">
+  <div class="load-art" aria-hidden="true"><i></i></div>
+  <p role="status">Loading The Thirteenth Passenger…</p>
+  <button type="button" hidden>Retry</button>
+</div>
+<script defer src="loading.js"></script>
